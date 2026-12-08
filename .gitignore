@@ -7,6 +7,11 @@ gen/
 .cdsrc-private.json
 default-*.json
 *.sqlite
+*.db
+npm-debug.log*
+
+# Local IDE settings (keeps portable Node paths machine-specific)
+.vscode/
 
 # MTA
 mta_archives/

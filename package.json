@@ -4,7 +4,8 @@
   "description": "Welcome to your new CAP project.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch-prmanagement": "cds watch --open prmanagement/index.html?sap-ui-xx-viewCache=false --livereload false"
   },
   "repository": {
     "type": "git",
@@ -22,5 +23,14 @@
     "@cap-js/sqlite": "^3.1.3",
     "@sap/cds": "^10.2.2",
     "express": "^5.3.0"
-  }
+  },
+  "workspaces": [
+    "app/*"
+  ],
+  "devDependencies": {
+    "cds-plugin-ui5": "^0.17.0"
+  },
+  "sapux": [
+    "app/prmanagement"
+  ]
 }
